@@ -31,17 +31,7 @@ public class TintedBufferSource implements MultiBufferSource {
 
         private TintedVertexConsumer(VertexConsumer inner) {
             this.inner = inner;
-	}
-                @Override
-        public void unsetDefaultColor() {
-            inner.unsetDefaultColor();
         }
-
-        @Override
-        public void defaultColor(int r, int g, int b, int a) {
-            inner.defaultColor(r, g, b, a);
-        }
-
 
         @Override
         public VertexConsumer vertex(double x, double y, double z) {
@@ -66,12 +56,12 @@ public class TintedBufferSource implements MultiBufferSource {
             inner.overlayCoords(uv);
             return this;
         }
+
         @Override
         public VertexConsumer overlayCoords(int u, int v) {
             inner.overlayCoords(u, v);
             return this;
         }
-
 
         @Override
         public VertexConsumer uv2(int u, int v) {
@@ -83,6 +73,17 @@ public class TintedBufferSource implements MultiBufferSource {
         public VertexConsumer normal(float x, float y, float z) {
             inner.normal(x, y, z);
             return this;
+        }
+
+        @Override
+        public VertexConsumer defaultColor(int red, int green, int blue, int alpha) {
+            inner.defaultColor(red, green, blue, alpha);
+            return this;
+        }
+
+        @Override
+        public void unsetDefaultColor() {
+            inner.unsetDefaultColor();
         }
 
         @Override

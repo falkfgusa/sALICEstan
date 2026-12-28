@@ -42,6 +42,14 @@ public class PlayerEvents {
             return;
         }
         serverPlayer.getCapability(SandevistanCapability.INSTANCE).ifPresent(data -> data.tick(serverPlayer));
+        if (serverPlayer.tickCount % 40 == 0
+                && CuriosApi.getCuriosHelper().findFirstCurio(serverPlayer, ModItems.SANDEVISTAN.get()).isEmpty()) {
+            serverPlayer.getCapability(SandevistanCapability.INSTANCE).ifPresent(data -> {
+                if (data.isActive()) {
+                    data.setActive(false, serverPlayer);
+                }
+            });
+        }
     }
 
     @SubscribeEvent
@@ -90,7 +98,7 @@ public class PlayerEvents {
 
         private static void syncToPlayer(ServerPlayer player, SandevistanCapability data) {
             com.edgerunners.sandevistan.network.ModMessages.sendToPlayer(
-                    new S2CSyncStatePacket(player.getUUID(),data.isActive(), data.isOverheating(),
+                    new S2CSyncStatePacket(player.getUUID(), data.isActive(), data.isOverheating(),
                             data.getHeat(), SandevistanCapability.MAX_HEAT),
                     player);
         }

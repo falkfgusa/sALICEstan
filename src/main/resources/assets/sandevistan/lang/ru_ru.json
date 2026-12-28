@@ -1,8 +1,8 @@
 {
   "item.sandevistan.sandevistan": "Сандевистан",
-  "item.sandevistan.sandevistan.tooltip1": "Имплант-ускоритель рефлексов: замедляет мир до 20%, сохраняя вашу скорость на 100%.",
+  "item.sandevistan.sandevistan.tooltip1": "Имплант-ускоритель рефлексов: замедляет весь мир на 80% (до 20% скорости), сохраняя вашу скорость движения, атаки и копания на 100%.",
   "item.sandevistan.sandevistan.tooltip2": "Активация: [R]",
-  "item.sandevistan.sandevistan.tooltip3": "Не превышайте 30 секунд непрерывной работы - перегрев на 15 секунд.",
+  "item.sandevistan.sandevistan.tooltip3": "Не превышайте 30 секунд непрерывной работы - перегрев на 15 секунд с уроном.",
   "curios.identifier.implant": "Имплант",
   "key.sandevistan.activate": "Включить Сандевистан",
   "key.categories.sandevistan": "Sandevistan",

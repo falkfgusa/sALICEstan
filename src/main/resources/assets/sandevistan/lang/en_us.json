@@ -1,8 +1,8 @@
 {
   "item.sandevistan.sandevistan": "Sandevistan",
-  "item.sandevistan.sandevistan.tooltip1": "Reflex booster implant: slows the world down to 20% while you keep 100% speed.",
+  "item.sandevistan.sandevistan.tooltip1": "Reflex booster implant: slows the whole world down by 80% (to 20% speed) while you keep 100% of your movement, attack and mining speed.",
   "item.sandevistan.sandevistan.tooltip2": "Activate: [R]",
-  "item.sandevistan.sandevistan.tooltip3": "Do not exceed 30 seconds of continuous use - it overheats for 15 seconds.",
+  "item.sandevistan.sandevistan.tooltip3": "Do not exceed 30 seconds of continuous use - it overheats for 15 seconds and burns you.",
   "curios.identifier.implant": "Implant",
   "key.sandevistan.activate": "Toggle Sandevistan",
   "key.categories.sandevistan": "Sandevistan",

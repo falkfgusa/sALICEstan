@@ -17,7 +17,7 @@ public class ClientSetup {
 
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
-        event.enqueueWork(() -> CuriosRendererRegistry.register(ModItems.SANDEVISTAN.get(), SpineImplantRenderer::new));
+        event.enqueueWork(() -> CuriosRendererRegistry.register(ModItems.SANDEVISTAN, SpineImplantRenderer::new));
     }
 
     @SubscribeEvent
