@@ -70,9 +70,9 @@ public final class AfterimageRenderer {
         RemotePlayer ghost = new RemotePlayer(level, player.getGameProfile());
         ghost.setPos(player.getX(), player.getY(), player.getZ());
         ghost.yRotO = player.yRotO;
-        ghost.yRot = player.yRot;
+        ghost.setYRot(player.getYRot());
         ghost.xRotO = player.xRotO;
-        ghost.xRot = player.xRot;
+        ghost.setXRot(player.getXRot());
         ghost.yHeadRotO = player.yHeadRotO;
         ghost.yHeadRot = player.yHeadRot;
         ghost.yBodyRotO = player.yBodyRotO;

@@ -32,6 +32,10 @@ public class TintedBufferSource implements MultiBufferSource {
         private TintedVertexConsumer(VertexConsumer inner) {
             this.inner = inner;
         }
+        @Override
+        public void unsetDefaultColor() {
+            inner.unsetDefaultColor();
+        }
 
         @Override
         public VertexConsumer vertex(double x, double y, double z) {
