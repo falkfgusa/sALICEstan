@@ -1,5 +1,6 @@
 package com.edgerunners.sandevistan.item;
 
+import top.theillusivec4.curios.api.type.capability.ICurio;
 import com.edgerunners.sandevistan.client.render.SandevistanItemRenderer;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
@@ -90,8 +91,8 @@ public class SandevistanItem extends Item implements ICurioItem, GeoAnimatable {
     }
 
     @Override
-    public SoundEvent getEquipSound(SlotContext slotContext, ItemStack stack) {
-        return SoundEvents.ARMOR_EQUIP_NETHERITE;
+    public ICurio.SoundInfo getEquipSound(SlotContext slotContext, ItemStack stack) {
+        return new ICurio.SoundInfo(SoundEvents.ARMOR_EQUIP_NETHERITE, 1.0F, 1.0F);
     }
 
     @Override
