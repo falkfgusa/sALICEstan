@@ -1,5 +1,6 @@
 package com.edgerunners.sandevistan.client.animation;
 
+import dev.kosmx.playerAnim.core.data.KeyframeAnimation;
 import com.edgerunners.sandevistan.SandevistanMod;
 import dev.kosmx.playerAnim.api.layered.AnimationStack;
 import dev.kosmx.playerAnim.api.layered.IAnimation;
