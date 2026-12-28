@@ -41,9 +41,10 @@ Overheat system, afterimages, spine implant model.
     ordering="AFTER"
     side="BOTH"
 
-[[dependencies.${mod_id}]]
+[[dependencies.sandevistan]]
     modId="playeranimator"
     mandatory=true
-    versionRange="${playeranim_version_range}"
-    ordering="AFTER"
+    versionRange="[1.0.0,)"
+    ordering="NONE"
     side="CLIENT"
+
