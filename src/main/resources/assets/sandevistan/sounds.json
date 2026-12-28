@@ -1,0 +1,32 @@
+{
+  "sandevistan_activate": {
+    "category": "player",
+    "subtitle": "subtitles.sandevistan.activate",
+    "sounds": [
+      {
+        "name": "sandevistan:sandevistan_activate",
+        "volume": 1.0
+      }
+    ]
+  },
+  "sandevistan_deactivate": {
+    "category": "player",
+    "subtitle": "subtitles.sandevistan.deactivate",
+    "sounds": [
+      {
+        "name": "sandevistan:sandevistan_deactivate",
+        "volume": 1.0
+      }
+    ]
+  },
+  "sandevistan_overheat": {
+    "category": "player",
+    "subtitle": "subtitles.sandevistan.overheat",
+    "sounds": [
+      {
+        "name": "sandevistan:sandevistan_overheat",
+        "volume": 1.2
+      }
+    ]
+  }
+}
