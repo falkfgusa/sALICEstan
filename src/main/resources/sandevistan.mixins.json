@@ -6,7 +6,8 @@
   "refmap": "sandevistan.refmap.json",
   "mixins": [
     "ServerLevelMixin",
-    "LevelEntityTickMixin"
+    "LevelEntityTickMixin",
+    "LevelBlockEntityTickMixin"
   ],
   "injectors": {
     "defaultRequire": 1

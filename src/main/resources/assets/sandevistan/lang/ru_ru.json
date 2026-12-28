@@ -9,5 +9,6 @@
   "subtitles.sandevistan.activate": "Активация Сандевистана",
   "subtitles.sandevistan.deactivate": "Деактивация Сандевистана",
   "subtitles.sandevistan.overheat": "Перегрев Сандевистана",
-  "message.sandevistan.overheat": "САНДЕВИСТАН ПЕРЕГРЕЛСЯ!"
+  "message.sandevistan.overheat": "САНДЕВИСТАН ПЕРЕГРЕЛСЯ!",
+  "overlay.sandevistan.overheat": "ПЕРЕГРЕВ!"
 }

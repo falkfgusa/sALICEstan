@@ -9,5 +9,6 @@
   "subtitles.sandevistan.activate": "Sandevistan activates",
   "subtitles.sandevistan.deactivate": "Sandevistan deactivates",
   "subtitles.sandevistan.overheat": "Sandevistan overheats",
-  "message.sandevistan.overheat": "SANDEVISTAN OVERHEATED!"
+  "message.sandevistan.overheat": "SANDEVISTAN OVERHEATED!",
+  "overlay.sandevistan.overheat": "OVERHEAT!"
 }

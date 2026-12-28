@@ -15,3 +15,16 @@
 
 Сборка: gradlew build. Gradle wrapper (gradlew/gradlew.bat/gradle-wrapper.jar)
 возьмите из свежего Forge MDK или сгенерируйте: gradle wrapper --gradle-version 8.1.1.
+
+
+## Step 3 - Time slow, visuals, GeckoLib, PlayerAnimator
+
+- Mixins: ServerLevelMixin + LevelEntityTickMixin (server/client levels), LevelBlockEntityTickMixin.
+  4 of 5 ticks are skipped for entities and block entities while a Sandevistan is active.
+  Players always tick at full speed.
+- Afterimage: client-side RemotePlayer ghosts, tinted green->teal, ~0.7s fade, rendered at
+  RenderLevelStageEvent.AFTER_PARTICLES.
+- HUD: teal vignette + heat bar + blinking overheat indicator (RegisterGuiOverlaysEvent).
+- GeckoLib: geo/sandevistan.geo.json + animations, spine renderer registered via CuriosRendererRegistry.
+- PlayerAnimator: assets/sandevistan/player_animation/sandevistan_activate.json.
+- Client mixin config (mixins.client.json) removed intentionally - the client timer is not modified.

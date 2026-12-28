@@ -132,7 +132,7 @@ public class SandevistanData implements SandevistanCapability, INBTSerializable<
     public void syncToTracking(Player player) {
         if (player instanceof ServerPlayer serverPlayer) {
             ModMessages.sendToTracking(serverPlayer,
-                    new S2CSyncStatePacket(active, overheating, heat, SandevistanCapability.MAX_HEAT));
+                    new S2CSyncStatePacket(player.getUUID(), active, overheating, heat, SandevistanCapability.MAX_HEAT));
         }
     }
 

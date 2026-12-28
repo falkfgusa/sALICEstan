@@ -6,20 +6,27 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.network.NetworkEvent;
 
+import java.util.UUID;
 import java.util.function.Supplier;
 
 public class S2CSyncStatePacket {
 
+    private final UUID ownerId;
     private final boolean active;
     private final boolean overheating;
     private final int heat;
     private final int maxHeat;
 
-    public S2CSyncStatePacket(boolean active, boolean overheating, int heat, int maxHeat) {
+    public S2CSyncStatePacket(UUID ownerId, boolean active, boolean overheating, int heat, int maxHeat) {
+        this.ownerId = ownerId;
         this.active = active;
         this.overheating = overheating;
         this.heat = heat;
         this.maxHeat = maxHeat;
+    }
+
+    public UUID getOwnerId() {
+        return ownerId;
     }
 
     public boolean isActive() {
@@ -39,10 +46,12 @@ public class S2CSyncStatePacket {
     }
 
     public static S2CSyncStatePacket decode(FriendlyByteBuf buf) {
-        return new S2CSyncStatePacket(buf.readBoolean(), buf.readBoolean(), buf.readVarInt(), buf.readVarInt());
+        return new S2CSyncStatePacket(buf.readUUID(), buf.readBoolean(), buf.readBoolean(),
+                buf.readVarInt(), buf.readVarInt());
     }
 
     public void encode(FriendlyByteBuf buf) {
+        buf.writeUUID(ownerId);
         buf.writeBoolean(active);
         buf.writeBoolean(overheating);
         buf.writeVarInt(heat);

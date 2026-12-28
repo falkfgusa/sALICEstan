@@ -81,7 +81,6 @@ dependencies {
 mixin {
     add(sourceSets.main, "${mod_id}.refmap.json")
     config "${mod_id}.mixins.json"
-    config "${mod_id}.mixins.client.json"
 }
 
 tasks.named('processResources', ProcessResources).configure {
@@ -116,7 +115,7 @@ jar {
             'Specification-Version'  : '1',
             'Implementation-Title'   : project.name,
             'Implementation-Version' : project.jar.archiveVersion,
-            'MixinConfigs'           : "${mod_id}.mixins.json,${mod_id}.mixins.client.json"
+            'MixinConfigs'           : "${mod_id}.mixins.json"
         ])
     }
     finalizedBy 'reobfJar'
