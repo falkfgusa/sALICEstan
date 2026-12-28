@@ -27,9 +27,10 @@ public class C2SActivatePacket {
             if (sender == null) {
                 return;
             }
-            boolean wearingImplant = CuriosApi.getCuriosHelper()
-                    .findFirstCurio(ModItems.SANDEVISTAN.get(), sender)
-                    .isPresent();
+                    boolean wearingImplant = CuriosApi.getCuriosHelper()
+                .findFirstCurio(sender, ModItems.SANDEVISTAN.get())
+                .isPresent();
+
             if (!wearingImplant) {
                 return;
             }

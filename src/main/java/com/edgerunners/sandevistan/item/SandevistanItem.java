@@ -26,9 +26,10 @@ public class SandevistanItem extends Item implements ICurioItem {
     }
 
     @Override
-    public SoundEvent getEquipSound(SlotContext slotContext, ItemStack stack) {
-        return SoundEvents.ARMOR_EQUIP_NETHERITE;
+    public ICurio.SoundInfo getEquipSound(SlotContext slotContext, ItemStack stack) {
+        return new ICurio.SoundInfo(SoundEvents.ARMOR_EQUIP_NETHERITE, 1.0F, 1.0F);
     }
+
 
     @Override
     public void curioTick(SlotContext slotContext, ItemStack stack) {
