@@ -4,26 +4,7 @@
     "idle": {
       "loop": true,
       "animation_length": 2.0,
-      "bones": {
-        "implant": {
-          "rotation": {
-            "0.0":,
-            "2.0": [0, 0, 0]
-          }
-        }
-      }
-    },
-    "active": {
-      "loop": true,
-      "animation_length": 1.0,
-      "bones": {
-        "implant": {
-          "rotation": {
-            "0.0":,
-            "1.0": [0, 0, 0]
-          }
-        }
-      }
+      "bones": {}
     },
     "sandevistan_activate": {
       "loop": false,
