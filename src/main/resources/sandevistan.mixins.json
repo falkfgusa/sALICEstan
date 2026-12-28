@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.edgerunners.sandevistan.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "sandevistan.refmap.json",
+  "mixins": [
+    "ServerLevelMixin",
+    "LevelEntityTickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
