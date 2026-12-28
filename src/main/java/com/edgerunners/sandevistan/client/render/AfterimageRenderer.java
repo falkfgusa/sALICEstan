@@ -80,7 +80,7 @@ public final class AfterimageRenderer {
         ghost.setPose(player.getPose());
         ghost.setSprinting(player.isSprinting());
         ghost.swingTime = player.swingTime;
-        ghost.attackTime = player.attackTime;
+        
         ghost.hurtTime = player.hurtTime;
         ghost.setNoGravity(true);
         ghost.setSilent(true);
