@@ -66,6 +66,12 @@ public class TintedBufferSource implements MultiBufferSource {
             inner.overlayCoords(uv);
             return this;
         }
+        @Override
+        public VertexConsumer overlayCoords(int u, int v) {
+            inner.overlayCoords(u, v);
+            return this;
+        }
+
 
         @Override
         public VertexConsumer uv2(int u, int v) {
