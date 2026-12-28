@@ -1,5 +1,6 @@
 package com.edgerunners.sandevistan.item;
 
+import top.theillusivec4.curios.api.type.capability.ICurio;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
