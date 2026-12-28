@@ -76,10 +76,10 @@ public class TintedBufferSource implements MultiBufferSource {
         }
 
         @Override
-        public VertexConsumer defaultColor(int red, int green, int blue, int alpha) {
-            inner.defaultColor(red, green, blue, alpha);
-            return this;
-        }
+public void defaultColor(int red, int green, int blue, int alpha) {
+    inner.defaultColor(red, green, blue, alpha);
+}
+
 
         @Override
         public void unsetDefaultColor() {
