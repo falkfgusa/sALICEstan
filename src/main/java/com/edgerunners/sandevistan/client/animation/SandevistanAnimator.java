@@ -32,7 +32,7 @@ public final class SandevistanAnimator {
 
     public static void playActivation(LocalPlayer player) {
         ensureRegistered(player);
-        IAnimation animation = PlayerAnimationRegistry.getAnimation(ACTIVATION_ANIM);
+        KeyframeAnimation animation = PlayerAnimationRegistry.getAnimation(ACTIVATION_ANIM);
         if (animation != null) {
             LAYER.setAnimation(new KeyframeAnimationPlayer(animation));
         }
